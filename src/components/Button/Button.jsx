@@ -1,13 +1,13 @@
 import cls from "./Button.module.css";
 
-let isPrimary = false;
 
-export function Button(props) {
+export function Button(props) { 
   return (
-    <button
+    <button disabled={props.isDisabled} className={`${cls.btn} 
+    ${props.isActive ? cls.active: ""}`} 
       onClick={props.btnClick}
     >
-      {props.children}
+      {props.children}  
     </button>
   );
 }
